@@ -19,4 +19,14 @@ We're using the following Buildroot config fragment for the networking options:
 Here are the setups. Please add missing ones.
 
 * [Static Wired Ethernet](Static-Wired-Ethernet)
-* Link-local wired
+* [DHCP Wired Ethernet](DHCP-Wired-Ethernet)
+* [Link-local Wired Ethernet](Link-local-Wired-Ethernet)
+* [Two DHCP Wired Ethernets](Two-DHCP-Wired-Ethernets)
+* [DHCP WiFi WPA2](DHCP-WiFi-WPA2)
+* [DHCP WiFi None](DHCP-WiFi-None)
+* [DHCP WiFi WEP](DHCP-WiFi-WEP)
+* [DHCP WiFi WPA2 AP](DHCP-WiFi-WPA2-AP)
+* [DHCP-server USB](DHCP-server-USB)
+* [Static Wired Ethernet IPv6](Static-Wired-Ethernet-IPv6)
+* [PPP LTE Modem](PPP-LTE-Modem)
+
