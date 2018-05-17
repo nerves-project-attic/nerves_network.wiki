@@ -18,5 +18,5 @@ We're using the following Buildroot config fragment for the networking options:
 
 Here are the setups. Please add missing ones.
 
-* StaticWiredEthernet
+* Static Wired Ethernet
 * Link-local wired
