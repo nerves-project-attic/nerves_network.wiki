@@ -25,6 +25,8 @@ Here are the setups. Please add missing ones.
 * [DHCP WiFi WPA2](DHCP-WiFi-WPA2)
 * [DHCP WiFi None](DHCP-WiFi-None)
 * [DHCP WiFi WEP](DHCP-WiFi-WEP)
+* [DHCP WiFi WPA2 Hidden](DHCP-WiFi-WPA2-Hidden)
+* [Two DHCP WiFi WPA2](Two-DHCP-WiFi-WPA2)
 * [DHCP WiFi WPA2 AP](DHCP-WiFi-WPA2-AP)
 * [DHCP-server USB](DHCP-server-USB)
 * [Static Wired Ethernet IPv6](Static-Wired-Ethernet-IPv6)
