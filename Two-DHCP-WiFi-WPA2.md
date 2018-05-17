@@ -14,14 +14,14 @@ ssid="TestSSID"
 psk="supersecret"
 key_mgmt=WPA-PSK
 priority=1
-id_str="test-higher-priority"
+id_str="test-lower-priority"
 }
 network={
 ssid="TestSSID2"
 psk="supersecret2"
 key_mgmt=WPA-PSK
 priority=2
-id_str="test-lower-priority"
+id_str="test-higher-priority"
 }
 ```
 
