@@ -18,3 +18,5 @@ psk="supersecret"
 key_mgmt=WPA-PSK
 }
 ```
+
+tested: no
