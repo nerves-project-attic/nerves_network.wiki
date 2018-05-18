@@ -1,3 +1,14 @@
+# Wired Ethernet using static IP
+
+This is wired Ethernet, but with static IP addresses.
+
+## Required programs
+
+* Busybox ifup/ifdown
+* Busybox ip
+
+## Config files
+
 `/etc/network/interfaces`:
 
 ```config
@@ -17,5 +28,6 @@ iface eth0 inet static
 
 N/A
 
-Tested:
+## Tested
+
 No

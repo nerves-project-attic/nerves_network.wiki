@@ -1,6 +1,6 @@
 # Wired Ethernet using DHCP
 
-This is standard authenticated WiFi.
+This is the typical wired Ethernet setup.
 
 ## Required programs
 

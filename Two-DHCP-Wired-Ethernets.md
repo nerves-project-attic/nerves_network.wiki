@@ -1,3 +1,15 @@
+# Dual Wired Ethernet using DHCP
+
+This is the typical wired Ethernet setup.
+
+## Required programs
+
+* Busybox ifup/ifdown
+* Busybox ip
+* Busybox udhcpc
+
+## Config files
+
 `/etc/network/interfaces`:
 
 ```config
@@ -12,5 +24,6 @@ iface eth1 inet dhcp
 
 N/A
 
-Tested:
+## Tested
+
 No
