@@ -22,9 +22,11 @@ ssid="TestSSID"
 mode=2
 psk="supersecret"
 key_mgmt=WPA-PSK
-}```
+}
+```
 
 `/etc/udhcpd.conf`:
+
 ```
 start 		10.0.0.2
 end		10.0.0.20
