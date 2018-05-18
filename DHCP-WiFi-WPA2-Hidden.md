@@ -1,3 +1,16 @@
+# WiFi w/ WPA2 to hidden AP using DHCP
+
+This is standard authenticated WiFi, but to an AP that doesn't broadcast its SSID.
+
+## Required programs
+
+* Busybox ifup/ifdown
+* Busybox ip
+* Busybox udhcpc
+* wpa_supplicant
+
+## Config files
+
 `/etc/network/interfaces`:
 
 ```config
@@ -7,7 +20,8 @@ iface wlan0 inet dhcp
 ```
 
 `/etc/wpa_supplicant.conf`:
-```
+
+```config
 country=US
 network={
 ssid="TestSSID"
@@ -17,5 +31,6 @@ scan_ssid=1
 }
 ```
 
-Tested:
+## Tested
+
 No

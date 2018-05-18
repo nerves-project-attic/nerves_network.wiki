@@ -1,4 +1,16 @@
+# WiFi AP w/ a static IP address and DHCP server
+
 Set up a wireless access point, and serve dhcp addresses on it. Helpful for serving a single webpage for configuration utilities etc.
+
+## Required programs
+
+* Busybox ifup/ifdown
+* Busybox ip
+* Busybox udhcpd
+* wpa_supplicant
+
+## Config files
+
 `/etc/network/interfaces`:
 ```
 auto wlan0
@@ -34,4 +46,6 @@ end		10.0.0.20
 interface	wlan0
 ```
 
-tested: no
+## Tested
+
+connor-rigby

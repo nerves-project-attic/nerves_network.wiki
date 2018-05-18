@@ -1,4 +1,15 @@
+# Dual wired and wireless connections
+
 DHCP on both wireless and wired interfaces, useful for a mobile device that could either be plugged in at home or using WiFi on the go
+
+## Required programs
+
+* Busybox ifup/ifdown
+* Busybox ip
+* Busybox udhcpc
+* wpa_supplicant
+
+## Config files
 
 `/etc/network/interfaces`:
 
@@ -12,7 +23,8 @@ iface wlan0 inet dhcp
 ```
 
 `/etc/wpa_supplicant.conf`:
-```
+
+```config
 country=US
 network={
 ssid="TestSSID"
@@ -21,4 +33,10 @@ key_mgmt=WPA-PSK
 }
 ```
 
-tested: no
+## Tested
+
+No
+
+## Questions
+
+1. What happens when both are connected? Which one gets priority?

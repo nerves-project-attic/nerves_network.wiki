@@ -1,3 +1,15 @@
+# Wired Ethernet using DHCP
+
+This is standard authenticated WiFi.
+
+## Required programs
+
+* Busybox ifup/ifdown
+* Busybox ip
+* Busybox udhcpc
+
+## Config files
+
 `/etc/network/interfaces`:
 
 ```config
@@ -9,5 +21,6 @@ iface eth0 inet dhcp
 
 N/A
 
-Tested:
+## Tested
+
 No
