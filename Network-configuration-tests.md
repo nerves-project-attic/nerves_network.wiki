@@ -33,4 +33,5 @@ Here are the setups. Please add missing ones.
 * [Static Wired Ethernet IPv6](Static-Wired-Ethernet-IPv6)
 * [PPP LTE Modem](PPP-LTE-Modem)
 * [DHCP-server WPA2 host](Static-WiFi-Host-mode)
+* [Wired-802.1X-PEAP-MSCHAPv2](Wired-802.1X-PEAP-MSCHAPv2)
 
