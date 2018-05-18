@@ -32,5 +32,5 @@ Here are the setups. Please add missing ones.
 * [DHCP-server USB](DHCP-server-USB)
 * [Static Wired Ethernet IPv6](Static-Wired-Ethernet-IPv6)
 * [PPP LTE Modem](PPP-LTE-Modem)
-* [DHCP-server WPA2 host](Static WiFi Host mode)
+* [DHCP-server WPA2 host](Static-WiFi-Host-mode)
 
