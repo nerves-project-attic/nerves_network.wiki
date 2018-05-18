@@ -1,3 +1,4 @@
+Set up a wireless access point, and serve dhcp addresses on it. Helpful for serving a single webpage for configuration utilities etc.
 `/etc/network/interfaces`:
 ```
 auto wlan0
