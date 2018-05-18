@@ -1,3 +1,16 @@
+# WiFi w/ WPA2 using DHCP
+
+This is standard authenticated WiFi.
+
+## Required programs
+
+* Busybox ifup/ifdown
+* Busybox ip
+* Busybox udhcpc
+* wpa_supplicant
+
+## Config files
+
 `/etc/network/interfaces`:
 
 ```config
@@ -7,7 +20,8 @@ iface wlan0 inet dhcp
 ```
 
 `/etc/wpa_supplicant.conf`:
-```
+
+```config
 country=US
 network={
 ssid="TestSSID"
@@ -16,5 +30,6 @@ key_mgmt=WPA-PSK
 }
 ```
 
-Tested:
+## Tested
+
 No
