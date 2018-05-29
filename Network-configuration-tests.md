@@ -16,6 +16,18 @@ We're using the following Buildroot config fragment for the networking options:
 +BR2_PACKAGE_WPA_SUPPLICANT_PASSPHRASE=y
 ```
 
+We're using the following busybox config fragment:
+```
++CONFIG_RUN_PARTS=y
++CONFIG_FEATURE_RUN_PARTS_LONG_OPTIONS=y
++CONFIG_FEATURE_RUN_PARTS_FANCY=y
++CONFIG_LN=y
++CONFIG_TOUCH=y
++CONFIG_ROUTE=y
++CONFIG_MKTEMP=y
+```
+Hopefully, all we _should_ need is `CONFIG_ROUTE=y` in the long run.
+
 Here are the setups. Please add missing ones.
 
 * [Static Wired Ethernet](Static-Wired-Ethernet)
