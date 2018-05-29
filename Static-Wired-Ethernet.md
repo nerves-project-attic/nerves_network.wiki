@@ -14,14 +14,12 @@ This is wired Ethernet, but with static IP addresses.
 ```config
 auto eth0
 iface eth0 inet static
-    address 10.0.0.41
+    address 192.168.86.127
     netmask 255.255.255.0
-    network 10.0.0.0
-    broadcast 10.0.0.255
-    gateway 10.0.0.1
-    dns-nameservers 10.0.0.1 1.1.1.1
-    dns-domain acme.com
-    dns-search acme.com
+    network 192.168.86.0
+    broadcast 192.168.86.255
+    gateway 192.168.86.1
+    dns-nameservers 192.168.86.1 8.8.8.8
 ```
 
 `/etc/wpa_supplicant.conf`:
