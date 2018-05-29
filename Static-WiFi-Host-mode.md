@@ -23,12 +23,15 @@ iface wlan0 inet static
     dns-nameservers 10.0.0.1 1.1.1.1
     dns-domain acme.com
     dns-search acme.com
-    pre-up wpa_supplicant -B -Dwext -iwlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf; udhcpd /etc/udhcpcd.conf
+    pre-up wpa_supplicant -B w -i wlan0 -c /etc/wpa_supplicant.conf -dd; udhcpd /etc/udhcpcd.conf
     post-down killall -q wpa_supplicant; killall -q udhcpcd
 ```
 
 `/etc/wpa_supplicant.conf`:
 ```
+ctrl_interface=/var/run/wpa_supplicant
+ap_scan=1
+
 country=US
 network={
 ssid="TestSSID"
@@ -48,4 +51,8 @@ interface	wlan0
 
 ## Tested
 
-connor-rigby
+ConnorRigby Nerves/Buildroot:
+
+```elixir
+iex()> Nerves.Runtime.cmd("ifup", ["wlan0"], :info)
+```
