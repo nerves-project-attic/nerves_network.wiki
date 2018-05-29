@@ -11,7 +11,6 @@ This is the typical wired Ethernet setup.
 ## Config files
 
 `/etc/network/interfaces`:
-N/A
 
 ```config
 auto eth0
@@ -19,6 +18,8 @@ iface eth0 inet dhcp
 ```
 
 `/etc/wpa_supplicant.conf`:
+
+N/A
 
 Tested: ConnorRigby on Nerves/Buildroot
 ```elixir
