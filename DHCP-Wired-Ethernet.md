@@ -11,6 +11,7 @@ This is the typical wired Ethernet setup.
 ## Config files
 
 `/etc/network/interfaces`:
+N/A
 
 ```config
 auto eth0
