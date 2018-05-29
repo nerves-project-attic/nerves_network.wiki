@@ -3,7 +3,7 @@ There's an investigation going on for whether an Elixir library that generates `
 The immediate need is to enumerate and test every setup that we'd like to support to check for holes and make sure that we have the necessary programs included in our images to support this.
 
 We're using the following Buildroot config fragment for the networking options:
-```text
+```patch
 +BR2_PACKAGE_WIRELESS_REGDB=y
 +BR2_PACKAGE_WPA_SUPPLICANT=y
 +BR2_PACKAGE_WPA_SUPPLICANT_AP_SUPPORT=y
@@ -17,7 +17,7 @@ We're using the following Buildroot config fragment for the networking options:
 ```
 
 We're using the following busybox config fragment:
-```
+```patch
 +CONFIG_RUN_PARTS=y
 +CONFIG_FEATURE_RUN_PARTS_LONG_OPTIONS=y
 +CONFIG_FEATURE_RUN_PARTS_FANCY=y
